@@ -60,8 +60,8 @@
     "@testcontainers/postgresql": "12.2.2",
     "@vitest/coverage-v8": "4.1.12",
     "cross-env": "7.0.3",
-    "eslint": "9.39.5",
-    "neostandard": "0.12.1",
+    "eslint": "10.15.0",
+    "neostandard": "0.14.1",
     "testcontainers": "12.2.2",
     "vitest": "4.1.12"
   },
